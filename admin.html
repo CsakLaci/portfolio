@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Felület | Üzenetek</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header style="padding: 30px 0;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+      <div>
+        <h1 style="font-size: 1.8rem;">Admin Felület</h1>
+        <p class="subtitle" style="margin-bottom: 0;">Beérkezett üzenetek kezelése</p>
+      </div>
+      <div>
+        <a href="index.html" class="btn btn-outline">Vissza a főoldalra</a>
+        <button id="logout-btn" class="btn" style="display: none; margin-left: 8px; background-color: #ef4444; color: white;">Kijelentkezés</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Bejelentkező űrlap (csak akkor látszik, ha nem vagy belépve) -->
+    <section id="login-section" style="max-width: 450px; margin: 0 auto;">
+      <h2>Admin Bejelentkezés</h2>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="admin-email">E-mail cím</label>
+          <input type="email" id="admin-email" required placeholder="admin@email.hu">
+        </div>
+        <div class="form-group">
+          <label for="admin-password">Jelszó</label>
+          <input type="password" id="admin-password" required placeholder="••••••••">
+        </div>
+        <button type="submit" id="login-btn" class="btn" style="width: 100%;">Belépés</button>
+        <p id="login-status" class="status-msg"></p>
+      </form>
+    </section>
+
+    <!-- Üzenetek lista (csak sikeres belépés után jelenik meg) -->
+    <section id="dashboard-section" style="display: none;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h2 style="margin-bottom: 0;">Beérkezett üzenetek (<span id="msg-count">0</span>)</h2>
+        <button id="refresh-btn" class="btn btn-outline">Frissítés</button>
+      </div>
+      
+      <div id="messages-list">
+        <p>Betöltés...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- A Supabase könyvtár és az admin logika -->
+  <script src="https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

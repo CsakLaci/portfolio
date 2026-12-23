@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólió | Programtervező informatikus hallgató</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>[Veres László]</h1>
+      <p class="subtitle">Programtervező informatikus hallgató &bull; Szoftverfejlesztő (OKJ)</p>
+      <div class="links">
+        <a href="https://github.com/CsakLaci" target="_blank" class="btn">GitHub Profilom</a>
+        <a href="#kapcsolat" class="btn btn-outline">Kapcsolatfelvétel</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Rólam szekció -->
+    <section id="rolam">
+      <h2>Rólam</h2>
+      <p>
+        Jelenleg a <strong>Nyíregyházi Egyetem</strong> programtervező informatikus szakos hallgatója vagyok (levelező tagozaton), emellett rendelkezem egy korábbi <strong>szoftverfejlesztő OKJ</strong> végzettséggel. 
+      </p>
+      <p>
+        Több mint 5 évig dolgoztam az autóiparban (Audi Hungaria), ahol logisztikai és termeléstámogató területeken szereztem erős munkamorált, precizitást és rendszerszemléletet. Jelenleg debreceni belépő szintű IT-pozíciót (fejlesztés, rendszerüzemeltetés, IT support vagy tesztelés) keresek, ahol kamatoztathatom a tudásomat és fejlődhetek.
+      </p>
+    </section>
+
+    <!-- Készségek szekció -->
+    <section id="keszsegek">
+      <h2>Technikai ismeretek</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Rendszerek &amp; Nyelvek</h3>
+          <p>C nyelv, Linux (mobil Linux környezetek), alapvető C# / Java / Python ismeretek</p>
+        </div>
+        <div class="skill-card">
+          <h3>Webfejlesztés</h3>
+          <p>HTML5, CSS3, JavaScript (ES6+), PHP alapok, Git verziókezelés</p>
+        </div>
+        <div class="skill-card">
+          <h3>Adatbázisok &amp; Vállalati IT</h3>
+          <p>SQL (PostgreSQL, MySQL, SQLite), SAP felhasználói ismeretek</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projektek szekció -->
+    <section id="projektek">
+      <h2>Kiemelt Projektjeim</h2>
+      
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Mobil Linux alkalmazás fejlesztése C nyelven</h3>
+          <span class="tag">C</span>
+          <span class="tag">Linux</span>
+          <span class="tag">Folyamatban</span>
+        </div>
+        <p>
+          Natív C nyelven írt alkalmazás mobil Linux környezetre. A projekt célja az alacsony szintű erőforrás-kezelés, a rendszerhívások és a hardverközeli programozás gyakorlása valós környezetben.
+        </p>
+        <a href="https://github.com" target="_blank" class="project-link">Forráskód megtekintése GitHubon &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-header">
+          <h3>Portfólió oldal PostgreSQL adatbázis-kapcsolattal</h3>
+          <span class="tag">HTML/CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PostgreSQL / Supabase</span>
+        </div>
+        <p>
+          Reszponzív bemutatkozó weboldal, amely valós idejű felhőalapú PostgreSQL adatbázishoz kapcsolódik a kapcsolatfelvételi üzenetek biztonságos (RLS védelemmel ellátott) tárolásához.
+        </p>
+        <a href="https://github.com" target="_blank" class="project-link">Forráskód megtekintése GitHubon &rarr;</a>
+      </article>
+
+    </section>
+
+    <!-- Kapcsolatfelvételi űrlap (SQL adatbázisba ment) -->
+    <section id="kapcsolat">
+      <h2>Kapcsolatfelvétel</h2>
+      <p>Amennyiben felkeltettem az érdeklődését, küldjön üzenetet az alábbi űrlapon keresztül (az adatok közvetlenül egy PostgreSQL adatbázisba kerülnek):</p>
+      
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Név / Cégnév</label>
+          <input type="text" id="name" required placeholder="Pl. Kiss János - Minta Kft.">
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail cím</label>
+          <input type="email" id="email" required placeholder="nev@ceg.hu">
+        </div>
+        <div class="form-group">
+          <label for="message">Üzenet</label>
+          <textarea id="message" rows="4" required placeholder="Írja ide üzenetét..."></textarea>
+        </div>
+        <button type="submit" id="submit-btn" class="btn">Üzenet küldése</button>
+        <p id="form-status" class="status-msg"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 [Veres László] &bull; Debrecen</p>
+  </footer>
+  <script src="https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
