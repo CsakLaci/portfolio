@@ -1,4 +1,5 @@
 Személyes Portfólió & Admin Felület (Personal Portfolio & Admin Dashboard)
+(Folyamatban / Work in Progress)
 
 Reszponzív bemutatkozó weboldal és hitelesítéssel védett adminisztrációs felület, amely a folyamatban lévő szoftverfejlesztői projektjeimet és szakmai hátteremet mutatja be.
 Élő weboldal (Live Demo): https://csaklaci.github.io/portfolio/
