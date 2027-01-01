@@ -21,15 +21,11 @@ Használt technológiák (Tech Stack)
 
 Projekt felépítése (File Structure)
 
-Kód megjelenítése
-Diagram SVG-jének letöltése
-
 Helyi futtatás (Local Setup)
 
 1. Klónozd a repository-t:bash
 git clone https://github.com/CsakLaci/portfolio.git
 cd portfolio
-Körültekintően használja a kódot.
 2. Hozz létre egy projektet a Supabase-ben, és futtasd le a schema.sql fájlban található SQL utasításokat.
 3. Add meg a saját SUPABASE_URL és SUPABASE_ANON_KEY kulcsaidat a script.js és az admin.js fájlok elején.
 4. Nyisd meg az index.html fájlt egy helyi webszerver segítségével (pl. VS Code Live Server vagy python3 -m http.server).
